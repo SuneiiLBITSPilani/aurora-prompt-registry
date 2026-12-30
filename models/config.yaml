@@ -1,5 +1,3 @@
-# All three are open-weight models served through OpenRouter (hosted endpoints).
-# Check the exact model ids at https://openrouter.ai/models and edit if a name has changed.
 provider: openrouter
 base_url: https://openrouter.ai/api/v1
 api_key_env: OPENROUTER_API_KEY
@@ -10,16 +8,22 @@ models:
     openrouter_id: openai/gpt-oss-20b
     size: 20B (MoE, ~3.6B active)
     quantisation: provider default (hosted)
-    price_per_m_tokens_usd: {input: 0.03, output: 0.14}
+    price_per_m_tokens_usd:
+      input: 0.03
+      output: 0.14
   qwen3-14b:
     family: qwen
     openrouter_id: qwen/qwen3-14b
     size: 14B
     quantisation: provider default (hosted)
-    price_per_m_tokens_usd: {input: 0.06, output: 0.24}
-  deepseek-r1-distill-qwen-14b:
+    price_per_m_tokens_usd:
+      input: 0.06
+      output: 0.24
+  deepseek-v3:
     family: deepseek
-    openrouter_id: deepseek/deepseek-r1-distill-qwen-14b
-    size: 14B
+    openrouter_id: deepseek/deepseek-chat-v3-0324
+    size: 671B MoE (about 37B active)
     quantisation: provider default (hosted)
-    price_per_m_tokens_usd: {input: 0.15, output: 0.15}
+    price_per_m_tokens_usd:
+      input: 0.25
+      output: 1.0
