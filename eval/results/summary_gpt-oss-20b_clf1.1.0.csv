@@ -1,0 +1,5 @@
+prompt,version,model,n,schema_valid_first_pass,schema_valid_after_repair,task_metric,p50_latency_s,p95_latency_s,avg_tokens_in,avg_tokens_out,est_cost_usd
+order_issue_extractor,1.0.0,gpt-oss-20b,28,1.0,1.0,field exact-match avg=0.988,0.67,0.88,1679,106,0.00183
+issue_classifier,1.1.0,gpt-oss-20b,28,1.0,1.0,category acc=1.000 macroF1=1.000 severity acc=0.857,0.77,1.59,1855,120,0.00203
+resolution_policy_validator,1.0.0,gpt-oss-20b,28,1.0,1.0,action acc=1.000 refund acc=1.000 approval acc=0.893 rule-violations(1st pass)=0,0.68,1.13,1788,121,0.00198
+customer_reply_writer,1.0.0,gpt-oss-20b,28,1.0,1.0,rubric pass=0.952,0.79,1.03,1437,140,0.00176

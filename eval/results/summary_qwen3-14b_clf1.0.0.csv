@@ -1,0 +1,5 @@
+prompt,version,model,n,schema_valid_first_pass,schema_valid_after_repair,task_metric,p50_latency_s,p95_latency_s,avg_tokens_in,avg_tokens_out,est_cost_usd
+order_issue_extractor,1.0.0,qwen3-14b,28,1.0,1.0,field exact-match avg=0.976,1.07,1.97,1734,60,0.00331
+issue_classifier,1.0.0,qwen3-14b,28,1.0,1.0,category acc=0.929 macroF1=0.932 severity acc=0.714,0.95,1.79,1644,72,0.00324
+resolution_policy_validator,1.0.0,qwen3-14b,28,1.0,1.0,action acc=0.929 refund acc=0.929 approval acc=0.893 rule-violations(1st pass)=0,1.0,1.93,1809,73,0.00353
+customer_reply_writer,1.0.0,qwen3-14b,28,1.0,1.0,rubric pass=0.917,1.46,2.53,1459,111,0.0032
