@@ -1,0 +1,6 @@
+pydantic>=2
+jinja2
+pyyaml
+requests
+transformers
+tiktoken
